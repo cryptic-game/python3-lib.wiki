@@ -30,7 +30,7 @@ See the requirements.txt
 
 ## Init your Microservice
 
-```
+```python
 from cryptic import Microservice
 
 m: Microservice = Microservice("your_ms_name")
@@ -41,7 +41,7 @@ wrapper = m.get_wrapper()
 
 ## Defining Endpoints
 
-```
+```python
 from scheme import Text
 
 m.user_endpoint(path = ["info"], requires = {"user_name": Text()}
